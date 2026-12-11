@@ -45,6 +45,10 @@ Other Interests
 | [dsa-ai-camp-image-classification](https://github.com/sanjaykirupaharan/dsa-ai-camp-image-classification) | Image classification |
 | [my-contacts-backend](https://github.com/sanjaykirupaharan/my-contacts-backend) | Backend development using Node.js and MongoDB |
 
+### `~ $ git activity --last-year`
+
+![Contribution Graph](https://github-readme-insight-terminal-asci.vercel.app/svg/graph?user=sanjaykirupaharan&theme=ubuntu)
+
 ### `~ $ cat stack.txt`
 
 ```text
